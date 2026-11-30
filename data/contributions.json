@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T09:33:23.097995+00:00",
-  "total_contributions": 310,
+  "updated_at": "2026-11-30T10:42:00.781713+00:00",
+  "total_contributions": 293,
   "active_days": 80,
   "current_streak": 0,
   "longest_streak": 5,
@@ -1882,6 +1882,11 @@
     },
     {
       "date": "2026-11-29",
+      "count": 0,
+      "level": "NONE"
+    },
+    {
+      "date": "2026-11-30",
       "count": 0,
       "level": "NONE"
     }

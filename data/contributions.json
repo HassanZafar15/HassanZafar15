@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T09:53:57.337983+00:00",
+  "updated_at": "2026-12-06T09:33:48.680553+00:00",
   "total_contributions": 293,
-  "active_days": 80,
+  "active_days": 76,
   "current_streak": 0,
   "longest_streak": 5,
   "busiest_day": {
@@ -60,41 +60,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-01",
-      "count": 7,
-      "level": "SECOND_QUARTILE"
-    },
-    {
-      "date": "2025-12-02",
-      "count": 11,
-      "level": "THIRD_QUARTILE"
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": "NONE"
-    },
-    {
-      "date": "2025-12-04",
-      "count": 7,
-      "level": "SECOND_QUARTILE"
-    },
-    {
-      "date": "2025-12-05",
-      "count": 4,
-      "level": "FIRST_QUARTILE"
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": "NONE"
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1912,6 +1877,11 @@
     },
     {
       "date": "2026-12-05",
+      "count": 0,
+      "level": "NONE"
+    },
+    {
+      "date": "2026-12-06",
       "count": 0,
       "level": "NONE"
     }
